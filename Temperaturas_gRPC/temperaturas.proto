@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+service ConversorTemperatura {
+
+    rpc CelsiusAFahrenheit (Temperatura) returns (Resultado);
+
+    rpc FahrenheitACelsius (Temperatura) returns (Resultado);
+}
+
+message Temperatura {
+    double a = 1;
+}
+
+message Resultado {
+    double resultado = 1;
+}
+
